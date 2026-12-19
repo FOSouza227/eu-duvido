@@ -1,0 +1,17 @@
+{
+  "name": "Eu Duvido! Jogo do duvido",
+  "short_name": "Eu Duvido!",
+  "description": "Jogo de festa do duvido: sorteie o tema, aposte quantos itens consegue falar e grite Duvido!",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFD60A",
+  "theme_color": "#FFD60A",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
